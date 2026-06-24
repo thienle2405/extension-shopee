@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Shopee Affiliate Scraper",
+  "version": "1.0",
+  "permissions": [
+    "tabs",
+    "debugger"
+  ],
+  "host_permissions": [
+    "*://affiliate.shopee.vn/*"
+  ],
+  "background": {
+    "service_worker": "content.js"
+  },
+  "action": {}
+}
